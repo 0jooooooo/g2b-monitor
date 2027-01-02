@@ -1,0 +1,1 @@
+window.G2B_STATUS={"at":"2027-01-02 20:30","bad":[],"fail_at":""};
